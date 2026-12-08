@@ -1,0 +1,8 @@
+payment_id,ticket_id,payment_date,amount,payment_status
+1,1,"2026-12-08 13:25:10",1000.00,Successful
+2,2,"2026-12-08 13:25:10",500.00,Successful
+3,3,"2026-12-08 13:25:10",1600.00,Successful
+5,5,"2026-12-08 13:25:10",900.00,Successful
+6,6,"2026-12-08 13:25:10",300.00,Successful
+8,8,"2026-12-08 13:25:10",400.00,Successful
+9,9,"2026-12-08 13:25:10",800.00,Successful

@@ -1,0 +1,10 @@
+event_id,event_name,event_date,venue_id,organizer_id,ticket_price,total_seats
+1,"Music Festival",2026-12-15,1,1,600.00,1000
+2,"Tech Conference",2026-12-20,2,2,800.00,800
+3,"Food Carnival",2026-12-25,3,3,300.00,600
+4,"Business Summit",2027-01-10,4,4,1000.00,500
+5,"Dance Competition",2026-12-28,5,5,400.00,1200
+6,"Art Exhibition",2027-02-15,1,1,250.00,1000
+7,"Startup Meet",2027-01-20,2,2,600.00,800
+8,"Digital Expo",2027-03-10,1,1,700.00,1000
+9,"Developer Meet",2027-04-15,2,1,900.00,800
